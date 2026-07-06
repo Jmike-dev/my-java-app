@@ -13,7 +13,7 @@ public class Main {
 //        for(int j = 0; j < fivePrimeNum.length; j++){
 //            System.out.println(fivePrimeNum[j][3]);
 //        }
-        System.out.println(number[1][2]);
+//        System.out.println(number[1][2]);
 
 //        // Bird object - inherits Animal's methods
 //        Bird myBird = new Bird();
